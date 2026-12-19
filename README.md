@@ -19,7 +19,8 @@ This is a historical sample, not a current compensation benchmark. Sample sizes 
 ## Project materials
 
 - [Hiring presentation (.pptx)](Project%201%20Power%20Point%20-%20Tyler%20Levesque.pptx)
+- [Runnable Jupyter notebook](salary-analysis.ipynb)
 - [Notebook export (.pdf)](Project_1_jupyter_notebook_tyler_levesque.pdf)
 - [Analysis dataset (.csv)](project_1_data.csv)
 
-The PDF shows the analysis and outputs. A runnable notebook is not included in this repository.
+To reproduce the analysis, run `python -m pip install -r requirements.txt`, then open `salary-analysis.ipynb` in JupyterLab and choose **Run All**. The notebook uses the CSV already in this repository. The PDF shows the original analysis outputs.
